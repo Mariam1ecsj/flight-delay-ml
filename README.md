@@ -173,5 +173,5 @@ Full column descriptions: [Bureau of Transportation Statistics](https://www.tran
 
 ## Credits
 
-- **Notebook:** based on *"Predicting flight delays [Tutorial]"* by Fabien Daniel (September 2017), published on Kaggle.
+- **Notebook:** based on a public Kaggle tutorial, *"Predicting flight delays [Tutorial]"* (September 2017).
 - **Data:** U.S. Department of Transportation, Bureau of Transportation Statistics, via Kaggle.
